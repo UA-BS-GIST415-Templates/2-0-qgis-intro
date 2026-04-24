@@ -1,74 +1,84 @@
-# Assignment: Intro to QGIS
-## Worth: 30 points
+# Assignment: Introduction to QGIS
+## Worth: 30 Points
 
 ## Prerequisites
-- Install QGIS 3.12+ on your workstation - [Download](https://qgis.org/en/site/forusers/download.html)
-- Optional: Watch this 32-minute QGIS Tutorial for Absolute Beginners: https://www.youtube.com/watch?v=kCnNWyl9qSE
 
-## Deliverable
-`Pull request` to merge a new branch named `assignment` with `master`. Your branch should contain:
-1. `screencap-japan-map.png` `(6 pts)`
-2. `screencap-populated-capitals.png` `(6 pts)`
-3. `screencap-powerplants.png` `(6 pts)`
-4. `screencap-csv-map.png` `(6 pts)`
-5. `screencap-county-population.png` `(6 pts)`
+- **QGIS 3.28 LTR or later** installed on your workstation — [Download QGIS](https://qgis.org/en/site/forusers/download.html)
+  - Always install the **Long Term Release (LTR)** version for stability. As of 2025 this is QGIS 3.28 or 3.34. Do not install QGIS 2.x — the interface and tools are significantly different.
+- Optional warm-up: [QGIS for Absolute Beginners (32 min)](https://www.youtube.com/watch?v=kCnNWyl9qSE)
 
-## Background
+## Overview
 
-In the world of open source software, documentation can be distributed among many sources and its quality may vary from project
-to project. As with commercial software, documentation and online resources may be tied to specific versions of sofware
-which may or may not be well documented. Additionally, the dynamic nature of open source software also may require complex 
-dependencies on other open source projects which may or may not be pre-compiled for your particular operating system and
-the particular version of dependency that you need. These complexities can often lead to significant "startup" costs to 
-getting going with a particular software package. Likewise, outdated documentation or resources can lead to difficulty as
-well. As a user of open source software, you will need to be able to use your research skills to seek out high quality 
-information about the software that you are using or the problem you are addressing.
+In the world of open source GIS, documentation is distributed across many sources and quality varies widely. Tutorials may be written for older software versions, use slightly different menu paths, or reference plugins that have been renamed or moved. Part of becoming a competent open source GIS professional is developing the skill to adapt instructions written for one context to your actual software version.
 
-In this class, I am introducing you to a set of QGIS Tutorials provided and distributed under the Creative Commons License
-and available from http://www.qgistutorials.com. The use of this site in this class is three-fold: 
-1. You will be aware that it exists and recognize that it contains a number of very handy "recipes" for solving problems in QGIS
-2. You will follow a number of the tutorials cookbook-style to gain some basic familiarity with QGIS.
-3. You will glean enough information from the tutorials to accomplish your own tasks without following a recipe.
+This assignment uses the **QGIS Tutorials** site ([qgistutorials.com](http://www.qgistutorials.com)), a Creative Commons-licensed collection of step-by-step QGIS tutorials maintained by Ujaval Gandhi. You will follow five tutorials to build foundational QGIS skills: making a print layout map, filtering attribute data, applying vector symbology, importing CSV coordinates, and performing a table join.
+
+## Deliverables
+
+Submit a Pull Request merging a branch named `assignment` into `master`. Your branch must contain all five screenshots:
+
+| File | Points | Tutorial |
+|------|--------|----------|
+| `screencap-japan-map.png` | 6 pts | Tutorial 1 |
+| `screencap-populated-capitals.png` | 6 pts | Tutorial 2 |
+| `screencap-powerplants.png` | 6 pts | Tutorial 3 |
+| `screencap-csv-map.png` | 6 pts | Tutorial 4 |
+| `screencap-county-population.png` | 6 pts | Tutorial 5 |
 
 ## Assignment
 
-### 0. Checkout this assignment and create a new branch named `assignment`.
-Perform all your work in the `assignment` branch. When you have completed the assignment, submit a `Pull request` to merge `assignment` -> `master`.
+### Step 0 — Create Your Working Branch
 
-### 1. Follow the tutorial at http://www.qgistutorials.com/en/docs/3/making_a_map.html.
+Clone this repository using GitHub Desktop (if you have not already). Create a new branch named `assignment` and do all your work there. When finished, submit a Pull Request to merge `assignment` → `master`.
 
-Deliverable:
+### Tutorial 1 — Making a Map (Print Layout)
 
-Save your final map (step 35) and name it `screencap-japan-map.png`. 
+Follow: [qgistutorials.com/en/docs/3/making_a_map.html](http://www.qgistutorials.com/en/docs/3/making_a_map.html)
 
-### 2. Follow the tutorial at http://www.qgistutorials.com/en/docs/3/working_with_attributes.html.
+This tutorial walks you through creating a professional map of Japan using QGIS's Print Layout composer, including adding a title, legend, scale bar, and north arrow.
 
-Deliverable: 
+**Deliverable:** Export or screenshot your final map at the last step and save it as `screencap-japan-map.png`.
 
-Take a screenshot from your final step (step 16) and name it `screencap-populated-capitals.png`.
+> **QGIS 3.28+ note:** The Print Layout interface is largely the same as described in the tutorial. If you see `New Print Layout` instead of `New Print Composer`, that is the updated name — the functionality is identical.
 
-### 3. Follow the tutorial at http://www.qgistutorials.com/en/docs/3/basic_vector_styling.html.
+### Tutorial 2 — Working with Attribute Data
 
-Deliverable:
+Follow: [qgistutorials.com/en/docs/3/working_with_attributes.html](http://www.qgistutorials.com/en/docs/3/working_with_attributes.html)
 
-Take a screenshot of your final map (step 28) and name it `screencap-powerplants.png`.
+This tutorial covers opening attribute tables, filtering features using the `Select by Expression` tool, and exporting selected features. You will identify world capitals with populations over 1 million.
 
-### 4. Follow the tutorial at http://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html.
+**Deliverable:** Take a screenshot of your QGIS workspace at the final step showing the filtered populated capitals and save it as `screencap-populated-capitals.png`.
 
-Deliverable:
+### Tutorial 3 — Basic Vector Styling
 
-Take a screenshot of your QGIS workspace in the final step (step 4) and name it `screencap-csv-map.png`.
+Follow: [qgistutorials.com/en/docs/3/basic_vector_styling.html](http://www.qgistutorials.com/en/docs/3/basic_vector_styling.html)
 
-### 5. Follow the tutorial at http://www.qgistutorials.com/en/docs/3/performing_table_joins.html.
+This tutorial covers applying categorized and graduated symbology to a vector layer. You will style a global power plant dataset by fuel type using distinct colors.
 
-Deliverable:
+**Deliverable:** Take a screenshot of your final styled map and save it as `screencap-powerplants.png`.
 
-Take a screenshot of the `DB Manager` dialog bpx in Step 22 and name it `screencap-county-population.png`.
+### Tutorial 4 — Importing Spreadsheets and CSV Files
 
-## Deliverable
-New Pull Request to merge branch `assignment` to `master` with 5 files:
-- `screencap-japan-map.png`
-- `screencap-populated-capitals.png`
-- `screencap-powerplants.png`
-- `screencap-csv-map.png`
-- `screencap-county-population.png`
+Follow: [qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html](http://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html)
+
+This tutorial covers adding a CSV file containing latitude/longitude coordinates as a point layer in QGIS — a very common task when working with GPS data, city datasets, or field-collected data.
+
+**Deliverable:** Take a screenshot of your QGIS workspace at the final step showing the imported points on the map and save it as `screencap-csv-map.png`.
+
+### Tutorial 5 — Performing Table Joins
+
+Follow: [qgistutorials.com/en/docs/3/performing_table_joins.html](http://www.qgistutorials.com/en/docs/3/performing_table_joins.html)
+
+This tutorial covers joining tabular data (e.g., a CSV of census population data) to a spatial layer (e.g., US county boundaries) using a shared attribute key — the spatial equivalent of a VLOOKUP.
+
+**Deliverable:** Take a screenshot of the joined attribute table in QGIS at the final step showing the population data joined to the county layer and save it as `screencap-county-population.png`.
+
+> **QGIS 3.28+ note:** The DB Manager dialog referenced in older versions of this tutorial has been updated. If the tutorial instructs you to use DB Manager for the join, use **Layer Properties → Joins** instead, which is the current approach in QGIS 3.x.
+
+## Submission
+
+When you have all five screenshots:
+1. Add them to the `assignment` branch in your local repository
+2. Commit with a message like `Add all five QGIS intro screenshots`
+3. Push to GitHub and open a Pull Request from `assignment` → `master`
+4. Do not merge — leave the PR open for instructor review
